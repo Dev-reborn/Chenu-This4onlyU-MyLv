@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Forever Valentine</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400&display=swap');
+
+        body {
+            margin: 0; padding: 0;
+            background: #0f0c29; /* Deep space blue */
+            background: linear-gradient(to bottom, #2b0000, #000000);
+            height: 100vh; display: flex; align-items: center; justify-content: center;
+            font-family: 'Montserrat', sans-serif; overflow: hidden; color: #fff;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 50px 30px; border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center; max-width: 450px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            animation: fadeIn 3s ease-in-out;
+            position: relative; z-index: 10;
+        }
+
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: #ff4d6d; margin: 0; text-shadow: 0 0 20px rgba(255,77,109,0.5); }
+        
+        .message { font-size: 1.1rem; line-height: 1.8; letter-spacing: 1px; margin-top: 20px; font-weight: 300; color: #f0f0f0; }
+
+        .heart-main { font-size: 60px; color: #ff4d6d; filter: drop-shadow(0 0 10px #ff4d6d); animation: pulse 1.5s infinite; margin-bottom: 10px; }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Floating particles */
+        .particle { position: absolute; background: rgba(255, 255, 255, 0.5); border-radius: 50%; pointer-events: none; }
+    </style>
+</head>
+<body>
+    <div class="glass-card">
+        <div class="heart-main">❤</div>
+        <h1>You are my Favorite Frequency...</h1>
+        <div class="message">
+            <p>They say technology connects the world,<br>but nothing connects quite like us.</p>
+            <p>Even if the signals fade and the circuits break,<br>my love for you remains <b>hardwired</b> forever.</p>
+            <p style="font-style: italic; color: #ff4d6d;">Happy Valentine's Day, Mge Modiii.</p>
+        </div>
+    </div>
+
+    <script>
+        function createParticle() {
+            const p = document.createElement('div');
+            p.classList.add('particle');
+            const size = Math.random() * 5 + 2 + 'px';
+            p.style.width = size; p.style.height = size;
+            p.style.left = Math.random() * 100 + 'vw';
+            p.style.top = Math.random() * 100 + 'vh';
+            p.style.opacity = Math.random();
+            document.body.appendChild(p);
+            
+            setTimeout(() => { p.remove
